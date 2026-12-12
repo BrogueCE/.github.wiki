@@ -33,7 +33,10 @@ We believe this means, at a minimum, Brogue CE will support the following modes/
 
 # PROCESS BRIEF
 
-    GOAL: Aim for "consensus" but settle on "consent"; each voice must be heard and each concern answered.  Not everyone will agree with the direction, but we should all agree to move forward.
+    GOAL: Aim for "consensus" but settle on "consent";
+      each voice must be heard and each concern answered.
+      Not everyone will agree with the direction,
+      but we should all agree to move forward.
 
 ## PHASE 1 - PROPOSAL & COMMENTARY
 
