@@ -28,11 +28,17 @@ See the document "Brogue CE Community-Driven Feature Development Process" on the
 [As you discuss the proposal with other players, record their concerns in this section]
 
 ### CONCERN: [Summary of the concern]
+
 DATE: [YYYY-MM-DD]
+
 LINK: [When possible, a link to the discussion/comment where the concern was raised.]
+
 ANSWER: [Eventually, all concerns must be answered.  If the concern is valid and materially impacts the proposal, this may require adjusting the proposal.]
 
 ## IMPLEMENTATION:
+
 [NOTE: Brogue CE maintainers are NOT the implementors for your proposal!]
+
 [NOTE: The proposal author does NOT need to be a programmer!]
+
 [Most likely, this section will remain empty until the proposal is selected for implementation.  At some point, this section will document the details needed for implementation, along with consultation from the Brogue CE maintainers.]
