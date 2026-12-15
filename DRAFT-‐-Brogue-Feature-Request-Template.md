@@ -11,7 +11,7 @@ See the document "Brogue CE Community-Driven Feature Development Process" on the
 [Explain what the current gameplay behavior is, as it relates to your feature request.]
 
 ### REASON FOR CURRENT BEHAVIOR:
-[Most game elements exist for a reason, such as to balance an item or creature.  Give your best understanding as to why the current behavior was selected.  This may require discussion with experienced players, or diving through the code to look for comments.  Describing the reason for the current behavior will help convey the context of your request and give other's a sense of how well you know Brogue gameplay and the roguelike genre.]
+[Most game elements exist for a reason, such as to balance an item or creature.  Give your best understanding as to why the current behavior was selected.  This may require discussion with experienced players, or diving through the code to look for comments.  Describing the reason for the current behavior will help convey the context of your request and give others a sense of how well you know Brogue gameplay and the roguelike genre.]
 
 ### ISSUES WITH CURRENT BEHAVIOR:
 [Describe how the current behavior detracts from the enjoyment of playing Brogue.  Discuss the pros and cons of the current behavior.  Discuss the current behavior with other players and include their comments if appropriate.]
@@ -22,7 +22,7 @@ See the document "Brogue CE Community-Driven Feature Development Process" on the
 ## RECOMMENDATION:
 [Describe your proposal.  Lead with a brief statement of the concept (the TL;DR).  Then describe the idea with enough detail that experienced players and developers could understand how the recommendation affects the gameplay, the code, and what other parts of Brogue might be affected by the changes.]
 
-[Optional - WHY NOT: A good proposal should describe "why not" each of the alternative approaches.  This is an opportunity to highlight the subtlties of game design and how you feel your proposal improves over the alternatives.]
+[Optional - WHY NOT: A good proposal should describe "why not" each of the alternative approaches.  This is an opportunity to highlight the subtleties of game design and how you feel your proposal improves over the alternatives.]
 
 ## CONCERNS:
 [As you discuss the proposal with other players, record their concerns in this section]
